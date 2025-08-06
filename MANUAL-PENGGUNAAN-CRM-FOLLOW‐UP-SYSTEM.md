@@ -11,7 +11,7 @@
 
 ### URL Aplikasi
 ```
-https://[your-replit-domain].replit.app/
+https://crmautomation-nabawiherbal.replit.app/
 ```
 
 ### Kredensial Login
@@ -532,5 +532,5 @@ A:
 
 **Version:** 1.0  
 **Last Updated:** August 6, 2025  
-**Document Owner:** System Administrator  
+**Document Owner:** Tim Data NHI  
 **Review Schedule:** Monthly
