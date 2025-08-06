@@ -17,15 +17,15 @@ https://[your-replit-domain].replit.app/
 ### Kredensial Login
 
 **CRM Users:**
-- Username: `esti.crm` | Password: `Esti#258`
-- Username: `hilda.crm` | Password: `Hilda@147`
-- Username: `rania.crm` | Password: `Rania*369`
+- Username: `esti.crm` | Password: `******`
+- Username: `hilda.crm` | Password: `******`
+- Username: `rania.crm` | Password: `******`
 
 **Admin:**
-- Username: `admin` | Password: `Admin#852`
+- Username: `******` | Password: `******`
 
 **Superadmin:**
-- Username: `superadmin` | Password: `Super@963`
+- Username: `******` | Password: `******`
 
 ### Cara Login
 1. Buka halaman aplikasi
