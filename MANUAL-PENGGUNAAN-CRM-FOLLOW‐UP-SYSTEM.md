@@ -533,4 +533,3 @@ A:
 **Version:** 1.0  
 **Last Updated:** August 6, 2025  
 **Document Owner:** Tim Data NHI  
-**Review Schedule:** Monthly
