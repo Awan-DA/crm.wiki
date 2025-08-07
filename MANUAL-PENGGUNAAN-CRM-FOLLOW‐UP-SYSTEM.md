@@ -11,7 +11,7 @@
 
 ### URL Aplikasi
 ```
-https://crmautomation-nabawiherbal.replit.app/
+https://0fd7a8ba-60db-4fa0-9008-26a0c044b8d3-00-5qt6k45na7bv.kirk.replit.dev/
 ```
 
 ### Kredensial Login
